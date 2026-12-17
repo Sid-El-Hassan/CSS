@@ -1,0 +1,113 @@
+body{
+    font-family: "Edu VIC WA NT Hand" ;
+    background: linear-gradient(to bottom,blanchedalmond,rgb(255, 255, 255),gray);
+    font-weight: bolder;
+    font-style: italic;
+}
+
+li{
+    font-size: 18px;
+}
+
+div{
+
+    color: rgb(41, 58, 72);
+}
+
+#p1{
+ color: tomato;
+}
+
+#p2{
+ color: rgb(169, 114, 104);
+}
+
+#p3{
+ color: rgb(54, 30, 26);
+}
+
+#p4{
+ color: rgb(29, 22, 21);
+}
+
+.pair{
+    text-decoration: lightgray underline;
+    color: rgb(156, 33, 78);
+}
+
+.impair{
+    text-decoration: rgb(101, 88, 88) dotted underline;
+    color: rgb(65, 10, 45);
+}
+
+#pp{
+    font-size: 18px;
+    border-style: outset;
+    border-width: 1Opx;
+    border-radius: 15px;
+    border-color: black;
+    padding: 10px;
+}
+
+h4{
+border-top-style: dashed;
+border-bottom-style: dashed ;
+border-left-style: dashed;
+border-right-style: dashed;
+
+}
+
+#divfortest{
+background: linear-gradient(to top,white,black,red);
+border-top-style: dashed;
+border-bottom-style: dashed ;
+border-left-style: dashed;
+border-right-style: dashed;
+
+}
+
+#divfortest2{
+background-image: url(Images/MOmeow1_square\ \(2\).jpg);
+border-top-style: dashed;
+border-bottom-style: dashed;
+border-left-style: dashed;
+border-right-style: dashed;
+background-repeat: no-repeat;
+background-attachment:fixed;
+background-position: center;
+background-size: cover;
+}
+
+#diva{
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    border: 15px;
+    width: 750px;
+    height: 250px;
+    font-size: 22px;
+    background-color: lightblue;
+border-top-style: dashed;
+border-bottom-style: dashed;
+border-left-style: dashed;
+border-right-style: dashed;
+
+
+}
+
+#divo{
+    padding: 20px;
+    border: 15px;
+    width: 750px;
+    height: 250px;
+    font-size: 22px;
+    background-color: rgb(111, 131, 137);
+border-top-style: dashed;
+border-bottom-style: dashed;
+border-left-style: dashed;
+border-right-style: dashed;
+
+
+}
+
+
